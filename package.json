@@ -14,8 +14,8 @@
     "node": ">=26.13"
   },
   "devDependencies": {
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/github": "^12.0.11",
+    "@semantic-release/changelog": "^8.0.0",
+    "@semantic-release/github": "^13.0.0",
     "conventional-changelog-cli": "^5.0.0",
     "conventional-changelog-conventionalcommits": "^10.4.1",
     "conventional-changelog-preset-loader": "^6.0.1",
